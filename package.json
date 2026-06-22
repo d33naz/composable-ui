@@ -18,7 +18,7 @@
     "ts": "turbo run ts"
   },
   "devDependencies": {
-    "@babel/core": "^7.0.0",
+    "@babel/core": "^7.29.6",
     "husky": "^7.0.4",
     "lint-staged": "^12.4.1",
     "prettier": "^2.8.3",
